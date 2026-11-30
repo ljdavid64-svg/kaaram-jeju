@@ -6,7 +6,7 @@ Scope: layout/UX patterns only — no verbatim copy
 
 | # | URL | Note |
 |---|-----|------|
-| 1 | https://ljdavid64-svg.github.io/kaaram-jeju/ | Our site (also /workspace/kaaram-jeju/) |
+| 1 | https://kaaramjeju.co.kr/ | Our site (former preview: https://ljdavid64-svg.github.io/kaaram-jeju/ ; also /workspace/kaaram-jeju/) |
 | 2 | https://first-a.kr/ | 퍼스트 — strong layperson UX |
 | 3 | https://wappraisalcompany.com/ | W감정 — boutique (prior ref) |
 | 4 | https://www.msapp.co.kr/ | 미래새한 — HQ megasite |
