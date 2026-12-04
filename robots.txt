@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kaaramjeju.co.kr/sitemap.xml
+
+#DaumWebMasterTool:c2f4eb33c7af7fe5e3c62bc484170ef659c368b134efb7e7ae11f9245ebbcc18:SW9oqcv3g1LQIEecpRUWjQ==
